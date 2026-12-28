@@ -49,6 +49,7 @@ The global download manager and file transfer utilities sector represents a matu
 | **[Folx PRO (Electronic Team)](https://mac.eltima.com/download-manager.html)** | **~$10M–$50M** annual revenue (Electronic Team, Inc. / Eltima) | **$19.95** (one-time single license) or via Setapp ($9.99/mo) | **Free forever plan**: Basic 2-thread splitting, browser integration, auto-resume; limits download scheduling, multi-threading (up to 10 threads), and torrent search to PRO |
 | **[Internet Download Manager (Tonec)](https://www.internetdownloadmanager.com/)** | **~$15.1M** annual revenue (est. bootstrapped privately held) | **$11.95/yr** (1-year license, 1 PC) or **$24.95** (lifetime license, 1 PC) | **30-day fully functional free trial**: Unlimited features and acceleration for 30 days; all access blocked upon expiration without purchase |
 | **[Seedr (Seedr.cc)](https://www.seedr.cc/)** | **~$2M–$5M** annual revenue (est. bootstrapped indie SaaS) | **$3.95/mo** (Lite tier, 10 GB storage, proxy acceleration) | **Free forever plan**: 2 GB cloud storage limit, 1 active download slot, 480p SD media streaming cap, standard seeding ratio limit (1:1 or 12 hours) |
+| **[Titanium Download Manager](https://github.com/anondevxx/titanium-download-manager)** | Indie solo project (bootstrapped) | **Free** (proprietary, no paid tier) | **Free forever**: full feature set on Windows/macOS/Linux — segmented downloads over up to 64 parallel connections, verified resume, torrents, video downloading, built-in VPN; no account, ads or telemetry |
 
 ---
 
